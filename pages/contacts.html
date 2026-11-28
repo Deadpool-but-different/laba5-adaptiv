@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../styles/style.css">
+    <title>Контакты — Байкал Тур</title>
+</head>
+
+<body>
+
+    <header>
+        <div class="header-inner">
+            <h1><a href="../index.html">Байкал Тур</a></h1>
+
+            <div class="header-controls">
+                <button type="button" class="theme-toggle" aria-label="Переключить тему" title="Тема">
+                    <span class="theme-icon">🌙</span>
+                </button>
+                <button type="button" class="font-toggle" aria-label="Изменить размер шрифта" title="Размер шрифта">
+                    A+
+                </button>
+            </div>
+            
+            <button class="burger" type="button" aria-expanded="false" aria-controls="main-nav"
+                aria-label="Открыть меню">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="nav" id="main-nav" hidden>
+                <a href="../index.html">Главная</a>
+                <a href="./catalog.html">Туры</a>
+                <a href="./about.html">О нас</a>
+            </nav>
+        </div>
+    </header>
+    <div class="nav-overlay" hidden></div>
+
+    <main>
+
+        <section class="banner">
+            <h2>Свяжитесь с нами</h2>
+            <p>
+                Мы готовы ответить на ваши вопросы
+                и помочь с выбором путешествия.
+            </p>
+        </section>
+
+        <div class="content">
+
+            <section class="section">
+                <h2>Наши контакты</h2>
+
+                <div class="contact-item">
+                    <h3>Телефон</h3>
+                    <p>
+                        <a href="tel:+79001234567">
+                            +7 (900) 123-45-67
+                        </a>
+                    </p>
+                </div>
+
+                <div class="contact-item">
+                    <h3>Электронная почта</h3>
+                    <p>
+                        <a href="mailto:info@baikal-tour.ru">
+                            info@baikal-tour.ru
+                        </a>
+                    </p>
+                </div>
+
+                <div class="contact-item">
+                    <h3>Адрес</h3>
+                    <p>г. Иркутск, ул. Байкальская, д. 1</p>
+                </div>
+
+                <div class="contact-item">
+                    <h3>Время работы</h3>
+                    <p>Понедельник — пятница: 09:00–18:00</p>
+                    <p>Суббота — воскресенье: выходные</p>
+                </div>
+            </section>
+
+            <section class="section">
+                <h2>Форма обратной связи</h2>
+
+                <p>
+                    Заполните форму, и мы свяжемся с вами
+                    по указанным контактным данным.
+                </p>
+
+                <form id="contact-form">
+
+                    <label for="name">Ваше имя</label>
+                    <input type="text" id="name" name="name" placeholder="Введите ваше имя" minlength="2" required>
+
+                    <label for="email">Электронная почта</label>
+                    <input type="email" id="email" name="email" placeholder="example@mail.ru"
+                        pattern="[a-zA-Z0-9._%+\-]+@[a-zA-Z0-9.\-]+\.[a-zA-Z]{2,}"
+                        title="Введите корректный адрес, например example@mail.ru" required>
+
+                    <label for="subject">Тема обращения</label>
+                    <select id="subject" name="subject" required>
+                        <option value="">Выберите тему</option>
+                        <option value="booking">Вопрос о бронировании</option>
+                        <option value="tours">Вопрос о маршрутах</option>
+                        <option value="payment">Вопрос об оплате</option>
+                        <option value="other">Другое</option>
+                    </select>
+
+                    <label for="message">Ваше сообщение</label>
+                    <textarea id="message" name="message" placeholder="Напишите ваш вопрос..." minlength="10"
+                        required></textarea>
+
+                    <button type="submit" class="button">
+                        Отправить сообщение
+                    </button>
+
+                </form>
+            </section>
+
+        </div>
+
+    </main>
+
+    <footer>
+        <p>Байкал Тур © 2026</p>
+        <p>Телефон: +7 (900) 123-45-67</p>
+        <p>Email: info@baikal-tour.ru</p>
+    </footer>
+
+    <script>
+        const form = document.getElementById("contact-form");
+
+        form.addEventListener("submit", function (event) {
+            event.preventDefault();
+
+            alert(
+                "Спасибо за обращение!\n\n" +
+                "Ваше сообщение оформлено успешно."
+            );
+
+            form.reset();
+        });
+    </script>
+
+    <script src="../scripts/menu.js"></script>
+
+</body>
+
+</html>

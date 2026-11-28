@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="google-site-verification" content="XCGRu5hTvwF3BzbN1GRxw-MZ0cVOBAbhcMdPryyWI7w" />
+    <meta name="yandex-verification" content="2ba182f89481e479" />
+    <link rel="stylesheet" href="./styles/style.css">
+    <title>Байкал Тур — путешествия по горам</title>
+</head>
+
+<body>
+    <header>
+        <div class="header-inner">
+            <h1><a href="index.html">Байкал Тур</a></h1>
+
+            <div class="header-controls">
+                <button type="button" class="theme-toggle" aria-label="Переключить тему" title="Тема">
+                    <span class="theme-icon">🌙</span>
+                </button>
+                <button type="button" class="font-toggle" aria-label="Изменить размер шрифта" title="Размер шрифта">
+                    A+
+                </button>
+            </div>
+
+            <button class="burger" type="button" aria-expanded="false" aria-controls="main-nav"
+                aria-label="Открыть меню">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="nav" id="main-nav" hidden>
+                <a href="index.html">Главная</a>
+                <a href="./pages/catalog.html">Туры</a>
+                <a href="./pages/about.html">О нас</a>
+            </nav>
+        </div>
+    </header>
+    <div class="nav-overlay" hidden></div>
+
+    <main>
+        <section class="banner">
+            <h2>Открой для себя горный Байкал</h2>
+            <p>Незабываемые путешествия, горные маршруты и красота природы.</p>
+            <a href="./pages/catalog.html" class="button">Выбрать тур</a>
+        </section>
+
+        <section class="tours" id="tours">
+            <h2>Популярные маршруты</h2>
+
+            <div class="tours-grid">
+                <div class="tour-card">
+                    <img src="../img/pic1.jpg" alt="Горные вершины">
+                    <h3>Покорение вершин</h3>
+                    <p>Пеший маршрут по горным тропам с красивыми панорамами.</p>
+                    <p><b>От 12 000 ₽</b></p>
+                    <a href="./pages/tour.html?id=1" class="button">Подробнее</a>
+                </div>
+
+                <div class="tour-card">
+                    <img src="../img/pic2.jpg" alt="Озеро среди гор">
+                    <h3>Озёра Байкала</h3>
+                    <p>Знакомство с живописными озёрами и береговыми пейзажами.</p>
+                    <p><b>От 9 000 ₽</b></p>
+                    <a href="./pages/tour.html?id=2" class="button">Подробнее</a>
+                </div>
+
+                <div class="tour-card">
+                    <img src="../img/pic3.jpg" alt="Лесная тропа">
+                    <h3>Тропами тайги</h3>
+                    <p>Прогулка по лесам, горным тропам и местам отдыха на природе.</p>
+                    <p><b>От 7 000 ₽</b></p>
+                    <a href="./pages/tour.html?id=3" class="button">Подробнее</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="tours" id="about">
+            <h2>О нашем турагентстве</h2>
+            <p>
+                Мы организуем путешествия по горному Байкалу,
+                помогаем выбирать маршруты и знакомим туристов
+                с красотой сибирской природы.
+            </p>
+        </section>
+    </main>
+
+    <footer id="contacts">
+        <p>Байкал Тур © 2026</p>
+        <p>Телефон: +7 (900) 123-45-67</p>
+        <p>Email: info@baikal-tour.ru</p>
+    </footer>
+
+    <script src="./scripts/menu.js"></script>
+
+</body>
+
+</html>
